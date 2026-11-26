@@ -1,0 +1,10 @@
+{
+  "name": "急性期病棟 意思表示ボード",
+  "short_name": "意思表示ボード",
+  "description": "家族が選択肢を読み上げ、患者さんがうなずきや首振りで答えるためのボード",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f7fa",
+  "theme_color": "#153c5a"
+}
